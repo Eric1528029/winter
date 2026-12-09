@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2b">
+  <meta name="description" content="以互動關係圖讀懂中華職棒的球隊沿革、品牌更迭與六隊版圖。">
+  <title>從球隊沿革看中華職棒的成長｜互動關係圖</title>
+  <style>
+    :root{color-scheme:light;--ink:#172435;--muted:#657487;--paper:#f5f3ee;--card:#fffefa;--line:#e5e1d8;--navy:#101b2b;--navy2:#1b2c40;--gold:#e5ad49;--coral:#d26b4d;--teal:#357e78;--violet:#7963a8;--sky:#6289a7;--shadow:0 18px 55px #101b2b13}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI","Noto Sans TC",sans-serif;line-height:1.65}a{color:#195f78;text-underline-offset:3px}a:hover{color:#a24c2f}button{font:inherit}.wrap{width:min(1220px,calc(100% - 40px));margin:auto}.hero{background:radial-gradient(ellipse at 82% 10%,#324967 0,transparent 36%),linear-gradient(128deg,var(--navy),#16263a 68%,#20364b);color:#fff;padding:48px 0 38px;overflow:hidden}.eyebrow{color:#f0c774;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.hero h1{max-width:880px;font-size:clamp(2rem,5vw,3.55rem);line-height:1.2;letter-spacing:-.035em;margin:14px 0}.hero p{max-width:780px;color:#d3dce4;font-size:1.05rem;margin:0}.hero-meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.pill{display:inline-flex;align-items:center;border:1px solid #ffffff30;border-radius:999px;padding:5px 11px;color:#e7edf2;font-size:.8rem}.nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.nav a{color:#fff;text-decoration:none;padding:7px 12px;border-radius:8px;background:#ffffff12;font-size:.86rem}.nav a:hover{background:#ffffff24}.main{padding:30px 0 72px}.section{scroll-margin-top:20px;margin:24px 0 42px}.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:16px}.section-head h2{font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.2;letter-spacing:-.025em;margin:0}.section-head p{color:var(--muted);margin:8px 0 0}.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:14px 16px;border-bottom:1px solid var(--line)}.toolbar-label{font-weight:750;margin-right:4px}.control{border:1px solid #d6d4ce;background:#fffefa;color:var(--ink);border-radius:9px;padding:7px 12px;cursor:pointer;font-weight:700;font-size:.88rem}.control:hover{border-color:#7893a0}.control[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}.control.story{background:#fff6e4;border-color:#efd394}.control.story[aria-pressed="true"]{background:#7d4d26;border-color:#7d4d26;color:white}.toolbar .spacer{flex:1}.hint{font-size:.79rem;color:var(--muted)}.legend{display:flex;gap:12px 18px;flex-wrap:wrap;padding:12px 17px 4px}.legend-item{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;color:#4e5b6b}.swatch{width:11px;height:11px;border-radius:50%;display:inline-block}.graph-shell{overflow:auto;padding:4px 10px 12px}.graph-shell:focus{outline:3px solid #76a9bb;outline-offset:2px}.graph-svg{display:block;width:100%;min-width:760px;height:auto;max-height:820px}.edge{stroke:#a8b0b8;stroke-width:2.1;fill:none;marker-end:url(#arrow);transition:opacity .2s,stroke .2s,stroke-width .2s}.edge-label{font-size:12px;fill:#596779;paint-order:stroke;stroke:#fffefa;stroke-width:5px;stroke-linejoin:round;text-anchor:middle}.edge-group{transition:opacity .2s}.edge-group.dim,.node-group.dim{opacity:.13}.edge-group.active .edge{stroke:var(--coral);stroke-width:4;marker-end:url(#arrowActive)}.edge-group.active .edge-label{fill:#9d442d;font-weight:800}.node-group{cursor:pointer;transition:opacity .2s}.node-shape{stroke-width:2.5;filter:drop-shadow(0 3px 3px #16233818)}.node-label{font-size:13px;font-weight:800;text-anchor:middle;pointer-events:none;fill:#172435}.node-group.year .node-label{font-size:12px}.node-group.selected .node-shape{stroke:#c34e30;stroke-width:4}.node-group.path-node .node-shape{stroke:#cb573a;stroke-width:4}.node-group:hover .node-shape{filter:drop-shadow(0 4px 5px #16233835)}.detail-row{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(245px,.8fr);border-top:1px solid var(--line)}.detail{padding:18px 20px}.detail h3{margin:2px 0 8px;font-size:1.25rem;line-height:1.3}.detail p{margin:7px 0;color:#435164}.detail .micro{font-size:.8rem;color:var(--muted)}.detail ul{padding-left:20px;margin:8px 0}.detail li{margin:4px 0}.detail-side{border-left:1px solid var(--line);padding:18px 20px;background:#f8f6f0;border-radius:0 0 18px 0}.detail-side h4{margin:0 0 8px;font-size:.9rem}.detail-side a{display:block;margin:7px 0;font-size:.86rem}.story-card{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}.story{padding:19px 20px;border:1px solid var(--line);border-radius:14px;background:#fffefa}.story h3{font-size:1.05rem;margin:0 0 8px}.story p{margin:7px 0;color:#435164}.story .path-text{font-size:.88rem;color:#586779}.story .evidence{font-size:.84rem}.report-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.report-card{padding:20px 22px}.report-card h3{margin:0 0 9px;font-size:1.08rem}.report-card p{margin:8px 0}.report-card ul{padding-left:19px;margin:8px 0}.report-card li{margin:6px 0}.table-wrap{overflow:auto}.compare{width:100%;border-collapse:collapse;min-width:670px}.compare th,.compare td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line)}.compare th{background:#f1eee7;font-size:.85rem}.compare td{font-size:.9rem}.compare tr:last-child td{border-bottom:0}.source-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0;list-style:none}.source-list li{padding:14px 16px;background:#fffefa;border:1px solid var(--line);border-radius:12px}.source-list a{font-weight:800}.source-list small{display:block;color:var(--muted);margin-top:4px}.callout{padding:16px 18px;border-left:4px solid var(--gold);background:#fff8e9;border-radius:0 12px 12px 0;color:#4f4736}.footer{border-top:1px solid var(--line);padding:18px 0 0;color:var(--muted);font-size:.82rem}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:760px){.wrap{width:min(100% - 24px,1220px)}.hero{padding:34px 0 29px}.main{padding-top:18px}.section-head{display:block}.detail-row{grid-template-columns:1fr}.detail-side{border-left:0;border-top:1px solid var(--line);border-radius:0 0 18px 18px}.story-card,.report-grid,.source-list{grid-template-columns:1fr}.toolbar .spacer{display:none}.hint{flex-basis:100%}.graph-svg{max-height:none}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">互動圖解・CPBL 沿革</div>
+      <h1>從球隊沿革看中華職棒的成長</h1>
+      <p>沿著年份、競賽隊伍與隊名品牌，讀懂桃園球隊從 Lamigo 到 Rakuten 的品牌變化，以及台鋼雄鷹加入後的六隊格局。每條重要關係都附有來源與證據範圍。</p>
+      <div class="hero-meta"><span class="pill">名單快照：2024 賽季六隊</span><span class="pill">來源檢視：2026-12-09</span><span class="pill">繁體中文・可操作圖譜</span></div>
+      <nav class="nav" aria-label="頁面導覽"><a href="#graph">互動關係圖</a><a href="#questions">圖上提問</a><a href="#comparison">Before / After</a><a href="#sources">資料來源</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap main">
+    <section class="section" id="graph" aria-labelledby="graph-title">
+      <div class="section-head"><div><h2 id="graph-title">一張圖，兩個資料層次</h2><p>切換「基礎圖／擴充圖」；選取節點查看說明與來源，也可讓故事路徑聚焦在圖上。</p></div></div>
+      <div class="panel">
+        <div class="toolbar" role="toolbar" aria-label="關係圖控制">
+          <span class="toolbar-label">資料層次</span>
+          <button class="control mode-btn" data-mode="basic" aria-pressed="false">基礎圖</button>
+          <button class="control mode-btn" data-mode="expanded" aria-pressed="true">擴充圖</button>
+          <span class="spacer"></span>
+          <button class="control story" data-story="monkeys" aria-pressed="false">聚焦：桃猿沿革</button>
+          <button class="control story" data-story="six" aria-pressed="false">聚焦：六隊形成</button>
+          <button class="control" id="clear-focus">清除聚焦</button>
+          <span class="hint">可用滑鼠或鍵盤選取節點；圖面可左右捲動。</span>
+        </div>
+        <div class="legend" aria-label="圖例">
+          <span class="legend-item"><i class="swatch" style="background:#357e78"></i>聯盟／隊伍</span>
+          <span class="legend-item"><i class="swatch" style="background:#e5ad49"></i>年份</span>
+          <span class="legend-item"><i class="swatch" style="background:#d26b4d"></i>事件</span>
+          <span class="legend-item"><i class="swatch" style="background:#7963a8"></i>隊名品牌</span>
+          <span class="legend-item"><i class="swatch" style="background:#6289a7"></i>組織</span>
+        </div>
+        <div class="graph-shell" tabindex="0" aria-label="可捲動的關係圖區域">
+          <svg id="graph-svg" class="graph-svg" viewBox="0 0 1500 900" role="img" aria-labelledby="svg-title svg-desc">
+            <title id="svg-title">中華職棒球隊沿革與六隊格局關係圖</title><desc id="svg-desc">包含 CPBL 創立、1990 首季、桃猿隊名沿革、2019 年股權移轉基本協議與品牌公告、台鋼雄鷹加入和 2024 年六隊名單。點選節點可讀取證據。</desc>
+            <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a8b0b8"/></marker><marker id="arrowActive" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d26b4d"/></marker></defs>
+            <g id="edges"></g><g id="nodes"></g>
+          </svg>
+        </div>
+        <div class="detail-row" aria-live="polite">
+          <div class="detail" id="detail-main"><div class="eyebrow" style="color:#92702e">節點詳情</div><h3 id="detail-title">先選一個節點</h3><p id="detail-body">點選年份、事件、球隊或品牌，查看它在圖中的意思、可支持的說法與來源。</p><div id="detail-extra"></div></div>
+          <aside class="detail-side"><h4>此節點的資料依據</h4><div id="detail-sources"><span class="micro">尚未選取節點</span></div><p class="micro">來源日期：2026-12-09。來源頁面若限制自動讀取，請點連結開啟官方頁面核對。</p></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="types" aria-labelledby="types-title">
+      <div class="section-head"><div><h2 id="types-title">節點與連線怎麼讀</h2><p>圖中用不同節點承載「誰、何時、發生什麼」；連線描述可由來源支持的關係。</p></div></div>
+      <div class="report-grid">
+        <article class="panel report-card"><h3>節點類型與圖上實例</h3><ul>
+          <li><b>聯盟：</b>中華職棒大聯盟（CPBL），代表競賽制度與聯盟資料來源。</li>
+          <li><b>競賽隊伍：</b>桃園競賽隊伍、台鋼雄鷹與 2024 六隊名單中的各隊，代表聯盟承認並參與賽季的棒球隊伍。</li>
+          <li><b>隊名／品牌：</b>Lamigo Monkeys、Rakuten Monkeys（樂天桃猿），表示隊伍對外使用的名稱或品牌；不等同法律法人。</li>
+          <li><b>事件：</b>桃園主場與 Lamigo 更名、Rakuten 股權移轉基本協議、Rakuten 名稱公告、台鋼獲准加入等有日期的沿革紀錄。</li>
+          <li><b>年份：</b>1989、1990、2004、2011、2019、2022、2024，表示事件或賽季的時間點；年份節點不代表完整賽季資料。</li>
+          <li><b>組織：</b>Rakuten 集團、La New，僅在來源明載的 2019 年股權移轉基本協議中出現，不據此推定法律法人後續狀態。</li>
+        </ul></article>
+        <article class="panel report-card"><h3>連線意義與圖上實例</h3><ul>
+          <li><b>「成立／首季於」：</b>CPBL 與 1989 年成立、1990 年首季事件相連。</li>
+          <li><b>「代表隊名／使用品牌」：</b>桃園競賽隊伍和 Lamigo、Rakuten 品牌相連，呈現聯盟沿革中的隊名脈絡；不宣稱法人相同。</li>
+          <li><b>「在該年發生」：</b>隊伍更名、移轉協議、名稱公告或加入事件連到年份節點。</li>
+          <li><b>「簽訂基本協議」：</b>Rakuten 集團與 La New 連到 2019 年協議事件；用語保留公告原文的「基本協議」。</li>
+          <li><b>「加入／列入賽季名單」：</b>台鋼加入事件連到 CPBL；2024 六隊名單連到該季六支競賽隊伍。</li>
+        </ul></article>
+      </div>
+      <div class="callout" style="margin-top:14px"><b>名稱與身分界線：</b>圖中「隊伍」指競賽身分，「品牌」指隊名或對外識別，「組織」只按來源原文呈現。2019 公告說明雙方簽訂全數股權移轉的基本協議；本作業不將此句延伸成已完成交易的法律結論，也不推定球隊法人、經營權或其他年份的所有權。</div>
+    </section>
+
+    <section class="section" id="questions" aria-labelledby="questions-title">
+      <div class="section-head"><div><h2 id="questions-title">從圖上提出兩個問題</h2><p>按上方故事按鈕，對照下列路徑在圖上的節點與關係。</p></div></div>
+      <div class="story-card">
+        <article class="story"><h3>問題一｜Lamigo Monkeys 如何走到 Rakuten Monkeys（樂天桃猿）？</h3><p class="path-text"><b>圖上路徑：</b>2004 隊伍成立 → 2011 移往桃園並使用 Lamigo Monkeys → 2019 Rakuten 與 La New 簽訂全數股權移轉基本協議 → Rakuten 公告新隊名 Rakuten Monkeys。</p><p><b>如何由關係回答：</b>年份連到事件，事件再連到競賽隊伍、品牌或協議雙方。官方公告記載隊伍 2004 年成立、2011 賽季移至桃園並改名 Lamigo Monkeys；Rakuten 於 2019-09-19 公告基本協議，並於 2019-12-17 公告新名稱 Rakuten Monkeys。CPBL 名錄使用中文名稱「樂天桃猿」。</p><p class="evidence"><b>資料依據：</b><a href="https://global.rakuten.com/corp/news/press/2019/0919_01.html" target="_blank" rel="noreferrer">Rakuten 2019-09-19 公告</a>、<a href="https://global.rakuten.com/corp/news/press/2019/1217_03.html" target="_blank" rel="noreferrer">Rakuten 2019-12-17 新隊名公告</a>、<a href="https://www.cpbl.com.tw/" target="_blank" rel="noreferrer">CPBL 官方隊伍名錄</a>、<a href="https://www.cpbl.com.tw/teamhistory" target="_blank" rel="noreferrer">CPBL 球隊沿革</a>。</p></article>
+        <article class="story"><h3>問題二｜台鋼雄鷹加入如何形成 2024 年六隊格局？</h3><p class="path-text"><b>圖上路徑：</b>CPBL → 2022-04-27 通過台鋼成為第六隊 → 2022 年底正式加盟 → 2024 賽季六隊名單（六支競賽隊伍）。</p><p><b>如何由關係回答：</b>台鋼官方球隊介紹明載其於 2022 年底加盟並成為第六隊，球隊沿革又記載 04.27 通過常務理事會審查。CPBL 的隊伍名錄／沿革可核對 2024 名單：中信兄弟、統一 7-ELEVEn 獅、樂天桃猿、富邦悍將、味全龍、台鋼雄鷹。這回答的是競賽隊伍數與名單，不是六家法律法人或經營權的比較。</p><p class="evidence"><b>資料依據：</b><a href="https://www.tsghawks.com/about-hawks/" target="_blank" rel="noreferrer">台鋼雄鷹官方「關於球隊」</a>、<a href="https://www.cpbl.com.tw/teamhistory" target="_blank" rel="noreferrer">CPBL 球隊沿革</a>、<a href="https://www.cpbl.com.tw/standings/history" target="_blank" rel="noreferrer">CPBL 歷年球隊戰績</a>。隊伍名單年份：2024 賽季。</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="comparison" aria-labelledby="comparison-title">
+      <div class="section-head"><div><h2 id="comparison-title">Before / After｜擴充了哪些資料</h2><p>使用圖上「基礎圖／擴充圖」按鈕可直接比較差異。</p></div></div>
+      <div class="panel table-wrap"><table class="compare"><thead><tr><th>面向</th><th>Before｜基礎圖</th><th>After｜擴充圖</th></tr></thead><tbody>
+        <tr><td><b>隊名沿革</b></td><td>以桃園競賽隊伍和隊名品牌呈現 Lamigo → Rakuten 的概略順序。</td><td>新增 2004、2011、2019 年份與移往桃園、股權移轉基本協議、新隊名公告等事件節點及關係。</td></tr>
+        <tr><td><b>資料身分</b></td><td>以單一「隊伍」脈絡概括競賽隊伍和名稱。</td><td>新增「隊名／品牌」「組織」「事件」節點；把品牌變化和股權基本協議分開標示，並限制可支持的推論。</td></tr>
+        <tr><td><b>聯盟擴編</b></td><td>只顯示 CPBL 和現行球隊的基本隸屬關係。</td><td>新增 1989 創立、1990 首季、2022 台鋼成為第六隊及 2024 六隊名單等節點與時間關係。</td></tr>
+        <tr><td><b>新增／修正關係</b></td><td>「隊伍有名稱」和「隊伍參賽」等概略關係。</td><td>細分「於某年發生」「使用品牌」「簽訂基本協議」「成為第六隊」「列入 2024 名單」；年份、事件、組織與競賽隊伍不再混作同一節點。</td></tr>
+        <tr><td><b>可回答的問題</b></td><td>可說明隊名大致改變及現有隊伍。</td><td>可沿年份和事件解釋隊名品牌變化；可用台鋼加入和 2024 名單說明六隊格局如何形成，並逐項追查官方證據。</td></tr>
+      </tbody></table></div>
+    </section>
+
+    <section class="section" id="sources" aria-labelledby="sources-title">
+      <div class="section-head"><div><h2 id="sources-title">來源與查核範圍</h2><p>沿革主張優先引用 CPBL、台鋼與 Rakuten 官方資料；本頁最後檢視日為 2026-12-09。</p></div></div>
+      <ol class="source-list">
+        <li><a href="https://www.cpbl.com.tw/about/about" target="_blank" rel="noreferrer">CPBL｜關於中職</a><small>聯盟官方沿革入口；用於核對聯盟成立與首季年份。</small></li>
+        <li><a href="https://www.cpbl.com.tw/teamhistory" target="_blank" rel="noreferrer">CPBL｜球隊沿革</a><small>聯盟官方隊史入口；用於隊伍沿革與隊名脈絡交叉核對。</small></li>
+        <li><a href="https://www.cpbl.com.tw/standings/history" target="_blank" rel="noreferrer">CPBL｜歷年球隊戰績</a><small>官方歷年賽季資料；本作業標記 2024 賽季名單年份。</small></li>
+        <li><a href="https://www.cpbl.com.tw/" target="_blank" rel="noreferrer">CPBL｜官方網站與隊伍名錄</a><small>檢視日 2026-12-09；官網列有中信兄弟、統一 7-ELEVEn 獅、樂天桃猿、富邦悍將、味全龍、台鋼雄鷹。現行名錄不單獨證明 2024 歷史名單，歷史名單請配合沿革／歷年戰績查看。</small></li>
+        <li><a href="https://global.rakuten.com/corp/news/press/2019/0919_01.html" target="_blank" rel="noreferrer">Rakuten Group｜2019-09-19 股權移轉基本協議公告</a><small>原文標題指明 Lamigo Monkeys 全數股權移轉基本協議；正文記載隊伍 2004 年成立、2011 賽季移至桃園並使用 Lamigo Monkeys 名稱。文字為基本協議，非本作業自行認定的法律完成狀態。</small></li>
+        <li><a href="https://global.rakuten.com/corp/news/press/2019/1217_03.html" target="_blank" rel="noreferrer">Rakuten Group｜2019-12-17 新隊名公告</a><small>官方公告台灣職業棒球隊新名稱為 Rakuten Monkeys。</small></li>
+        <li><a href="https://www.tsghawks.com/about-hawks/" target="_blank" rel="noreferrer">台鋼雄鷹｜關於球隊</a><small>官方介紹寫明 2022 年底加盟 CPBL、成為第六隊；頁面沿革載有 04.27 審查通過紀錄。用於說明加入節點，不將加盟日等同一軍首場比賽日期。</small></li>
+      </ol>
+      <p class="callout"><b>名單年份：</b>文中「2024 六隊」指 2024 賽季競賽隊伍名單，不以目前（2026-12-09）官網名錄冒充歷史截面。六隊為中信兄弟、統一 7-ELEVEn 獅、樂天桃猿、富邦悍將、味全龍、台鋼雄鷹；請以 CPBL 歷年球隊沿革與歷年球隊戰績入口交叉查核。由於官方資料頁可能更新或限制自動讀取，連結直接指向官方頁面供追查。</p>
+    </section>
+    <footer class="footer"><p>中華職棒沿革關係圖｜資料檢視：2026-12-09｜2024 賽季名單快照｜此圖聚焦聯盟、競賽隊伍、事件、年份與對外隊名品牌。</p></footer>
+  </main>
+
+  <script>
+  (()=>{
+    const sources={
+      cpblAbout:{label:'CPBL｜關於中職',url:'https://www.cpbl.com.tw/about/about',date:'官方聯盟沿革入口'},
+      cpblHistory:{label:'CPBL｜球隊沿革',url:'https://www.cpbl.com.tw/teamhistory',date:'官方隊伍沿革入口'},
+      cpblResults:{label:'CPBL｜歷年球隊戰績',url:'https://www.cpbl.com.tw/standings/history',date:'官方歷年賽季資料'},
+      cpblHome:{label:'CPBL｜官方網站與隊伍名錄',url:'https://www.cpbl.com.tw/',date:'檢視 2026-12-09；現行隊伍名錄'},
+      rakutenTransfer:{label:'Rakuten｜2019-09-19 股權移轉基本協議',url:'https://global.rakuten.com/corp/news/press/2019/0919_01.html',date:'Rakuten Group 官方公告'},
+      rakutenName:{label:'Rakuten｜2019-12-17 新隊名公告',url:'https://global.rakuten.com/corp/news/press/2019/1217_03.html',date:'Rakuten Group 官方公告'},
+      tsgAbout:{label:'台鋼雄鷹｜關於球隊',url:'https://www.tsghawks.com/about-hawks/',date:'官方隊伍介紹與沿革'}
+    };
+    const nodes=[
+      {id:'cpbl',label:'中華職棒大聯盟',short:'CPBL',type:'league',x:735,y:82,r:65,body:'聯盟節點代表中華職棒大聯盟這個競賽組織。年份、隊伍和沿革事件透過關係連到聯盟；這不代表各球隊共用同一經營者或法人。',sources:['cpblAbout','cpblHistory','cpblHome']},
+      {id:'y1989',label:'1989',type:'year',x:180,y:218,r:35,body:'CPBL 成立年份。請由 CPBL 官方「關於中職」沿革頁核對。',sources:['cpblAbout']},
+      {id:'eFounded',label:'聯盟成立',type:'event',x:365,y:218,r:54,body:'聯盟成立是本圖的歷史起點。圖示表達年份與事件的關係，不把成立年份和首個賽季混為一談。',sources:['cpblAbout']},
+      {id:'y1990',label:'1990',type:'year',x:555,y:218,r:35,body:'CPBL 首個賽季年份。聯盟成立於 1989，首季於 1990，兩者是不同節點。',sources:['cpblAbout','cpblHistory','cpblResults']},
+      {id:'eFirst',label:'CPBL 首季',type:'event',x:735,y:218,r:50,body:'1990 年為 CPBL 首季。1990 年參賽球隊數和球隊沿革，請在官方隊史與歷年戰績頁交叉核對。',sources:['cpblHistory','cpblResults']},
+      {id:'y2004',label:'2004',type:'year',x:180,y:422,r:35,body:'Rakuten 官方 2019 年公告指出，Lamigo Monkeys 對應的職業棒球隊成立於 2004 年。此處不據此推定法律法人同年成立。',sources:['rakutenTransfer']},
+      {id:'eFoundedMonkeys',label:'桃園沿革脈絡中的隊伍成立',type:'event',x:390,y:422,r:68,body:'Rakuten 的 2019 年官方稿記載該隊伍成立於 2004 年。關係圖把「競賽隊伍沿革」和「法人設立」分開；來源不足以回答後者。',sources:['rakutenTransfer','cpblHistory']},
+      {id:'taoyuanTeam',label:'桃園競賽隊伍',short:'桃園隊伍',type:'team',x:735,y:422,r:61,body:'此節點概括 CPBL 隊史中的桃園隊伍沿革。它表示競賽隊伍／聯盟隊史脈絡，不代表所有年份的法律法人或經營權不變。',sources:['cpblHistory','rakutenTransfer','rakutenName']},
+      {id:'y2011',label:'2011',type:'year',x:1085,y:422,r:35,body:'Rakuten 官方公告以「from the 2011 season」記載隊伍主場移至桃園，並改名 Lamigo Monkeys。',sources:['rakutenTransfer']},
+      {id:'eMove',label:'移往桃園、使用 Lamigo 名稱',type:'event',x:920,y:422,r:64,body:'2019 年 Rakuten 公告回顧：球隊自 2011 賽季移至桃園，並更名 Lamigo Monkeys。這是隊伍主場／隊名沿革，不是法律法人更名的證據。',sources:['rakutenTransfer','cpblHistory']},
+      {id:'brandLamigo',label:'Lamigo Monkeys',type:'brand',x:545,y:558,r:56,body:'Rakuten 2019 年公告使用的英文隊名。這是對外球隊名稱／品牌節點，不是法人節點。',sources:['rakutenTransfer']},
+      {id:'y2019',label:'2019',type:'year',x:180,y:680,r:35,body:'Rakuten 兩則官方公告的年份：9 月 19 日公布與 La New 的全數股權移轉基本協議；12 月 17 日公布新隊名。',sources:['rakutenTransfer','rakutenName']},
+      {id:'rakutenOrg',label:'Rakuten Group',type:'org',x:390,y:680,r:53,body:'Rakuten Group 為 2019 官方公告的協議一方。圖中不延伸推論公告後的股權完成狀況、其後經營安排或特定本地法人。',sources:['rakutenTransfer']},
+      {id:'laNew',label:'La New',type:'org',x:600,y:680,r:45,body:'La New 為 Rakuten 2019-09-19 公告所列的基本協議另一方。',sources:['rakutenTransfer']},
+      {id:'eTransfer',label:'全數股權移轉基本協議',type:'event',x:390,y:824,r:69,body:'2019-09-19 Rakuten 公告稱，Rakuten 與 La New 簽訂關於移轉 Lamigo Monkeys 全數股權的基本協議。保留公告中的「基本協議」字樣，不改寫成已完成交易或法人變更。',sources:['rakutenTransfer']},
+      {id:'eNewName',label:'公告新隊名',type:'event',x:820,y:680,r:52,body:'2019-12-17 Rakuten Group 公告，Lamigo Monkeys 的新隊名為 Rakuten Monkeys。中文「樂天桃猿」可由 CPBL 官方隊伍名錄核對。',sources:['rakutenName','cpblHome','cpblHistory']},
+      {id:'brandRakuten',label:'Rakuten Monkeys／樂天桃猿',type:'brand',x:1030,y:680,r:66,body:'Rakuten 公告的英文名稱為 Rakuten Monkeys；CPBL 官方中文隊伍名錄使用「樂天桃猿」。此節點表示隊名／品牌，不代表法律法人名稱。',sources:['rakutenName','cpblHome','cpblHistory']},
+      {id:'tsg',label:'台鋼雄鷹',type:'team',x:1280,y:680,r:53,body:'台鋼雄鷹官方球隊介紹記載球隊於 2022 年底加盟 CPBL、成為第六隊。這裡把它視為競賽隊伍；未從該說法推論法律法人。',sources:['tsgAbout','cpblHistory']},
+      {id:'y2022',label:'2022',type:'year',x:1210,y:824,r:35,body:'台鋼雄鷹官方球隊沿革記載 04.27 通過 CPBL 常務理事會審查成為第六隊；官方介紹亦稱 2022 年底正式加盟。',sources:['tsgAbout']},
+      {id:'eJoin',label:'台鋼成為第六隊／加盟',type:'event',x:1390,y:824,r:63,body:'台鋼雄鷹官方資料記載 2022 年 04.27 通過審查、成為第六隊，並於 2022 年底加盟 CPBL。本圖不把加盟審查日當成一軍首場日期。',sources:['tsgAbout','cpblHistory']},
+      {id:'y2024',label:'2024 賽季',type:'year',x:735,y:824,r:47,body:'本作業六隊名單的年份快照。名單是賽季競賽隊伍集合，請搭配 CPBL 歷年隊史／戰績資料核對；現行隊名錄另標示為檢視日 2026-12-09。',sources:['cpblHistory','cpblResults','cpblHome','tsgAbout']},
+      {id:'brothers',label:'中信兄弟',type:'team',x:130,y:824,r:43,body:'列入本作業的 2024 賽季六隊競賽名單。歷史年份請查 CPBL 歷年隊史與戰績。',sources:['cpblHistory','cpblResults']},
+      {id:'lions',label:'統一 7-ELEVEn 獅',type:'team',x:300,y:824,r:52,body:'列入本作業的 2024 賽季六隊競賽名單。歷史年份請查 CPBL 歷年隊史與戰績。',sources:['cpblHistory','cpblResults']},
+      {id:'fubon',label:'富邦悍將',type:'team',x:905,y:824,r:43,body:'列入本作業的 2024 賽季六隊競賽名單。歷史年份請查 CPBL 歷年隊史與戰績。',sources:['cpblHistory','cpblResults']},
+      {id:'dragons',label:'味全龍',type:'team',x:1045,y:824,r:43,body:'列入本作業的 2024 賽季六隊競賽名單。此圖未用「停賽／復隊」等主張，因作業主路徑不需要擴張到該段沿革。',sources:['cpblHistory','cpblResults']}
+    ];
+    const edges=[
+      {from:'cpbl',to:'eFounded',label:'成立事件',sources:['cpblAbout']},{from:'y1989',to:'eFounded',label:'發生於',sources:['cpblAbout']},
+      {from:'cpbl',to:'eFirst',label:'首季事件',sources:['cpblHistory','cpblResults']},{from:'y1990',to:'eFirst',label:'首季年份',sources:['cpblHistory','cpblResults']},
+      {from:'y2004',to:'eFoundedMonkeys',label:'成立年份',sources:['rakutenTransfer']},{from:'eFoundedMonkeys',to:'taoyuanTeam',label:'隊伍沿革',sources:['rakutenTransfer','cpblHistory']},
+      {from:'taoyuanTeam',to:'eMove',label:'隊伍事件',sources:['rakutenTransfer','cpblHistory']},{from:'y2011',to:'eMove',label:'發生於',sources:['rakutenTransfer']},{from:'eMove',to:'brandLamigo',label:'使用品牌',sources:['rakutenTransfer']},
+      {from:'y2019',to:'eTransfer',label:'發生於',sources:['rakutenTransfer']},{from:'rakutenOrg',to:'eTransfer',label:'協議一方',sources:['rakutenTransfer']},{from:'laNew',to:'eTransfer',label:'協議一方',sources:['rakutenTransfer']},{from:'eTransfer',to:'taoyuanTeam',label:'協議標的隊伍',sources:['rakutenTransfer']},
+      {from:'y2019',to:'eNewName',label:'發生於',sources:['rakutenName']},{from:'eNewName',to:'brandRakuten',label:'公告名稱',sources:['rakutenName']},{from:'taoyuanTeam',to:'brandRakuten',label:'聯盟隊史名稱',sources:['cpblHistory','cpblHome']},{from:'taoyuanTeam',to:'brandLamigo',label:'聯盟隊史名稱',sources:['cpblHistory','rakutenTransfer']},
+      {from:'y2022',to:'eJoin',label:'發生於',sources:['tsgAbout']},{from:'eJoin',to:'tsg',label:'成為第六隊',sources:['tsgAbout']},{from:'eJoin',to:'cpbl',label:'加盟聯盟',sources:['tsgAbout']},
+      {from:'y2024',to:'cpbl',label:'賽季名單',sources:['cpblHistory','cpblResults']},
+      ...['brothers','lions','brandRakuten','fubon','dragons','tsg'].map(id=>({from:'y2024',to:id,label:'列入 2024 名單',sources:id==='tsg'?['cpblHistory','cpblResults','tsgAbout']:['cpblHistory','cpblResults']}))
+    ];
+    const basics=new Set(['cpbl','taoyuanTeam','brandLamigo','brandRakuten','tsg','brothers','lions','fubon','dragons','y2024']);
+    const basicEdges=new Set(['taoyuanTeam|brandLamigo','taoyuanTeam|brandRakuten','y2024|cpbl','y2024|brothers','y2024|lions','y2024|brandRakuten','y2024|fubon','y2024|dragons','y2024|tsg']);
+    const stories={
+      monkeys:{label:'桃猿沿革',nodes:['y2004','eFoundedMonkeys','taoyuanTeam','y2011','eMove','brandLamigo','y2019','rakutenOrg','laNew','eTransfer','eNewName','brandRakuten'],edges:['y2004|eFoundedMonkeys','eFoundedMonkeys|taoyuanTeam','taoyuanTeam|eMove','y2011|eMove','eMove|brandLamigo','y2019|eTransfer','rakutenOrg|eTransfer','laNew|eTransfer','eTransfer|taoyuanTeam','y2019|eNewName','eNewName|brandRakuten','taoyuanTeam|brandRakuten','taoyuanTeam|brandLamigo']},
+      six:{label:'六隊形成',nodes:['cpbl','eFounded','y1989','eFirst','y1990','y2022','eJoin','tsg','y2024','brothers','lions','brandRakuten','fubon','dragons'],edges:['cpbl|eFounded','y1989|eFounded','cpbl|eFirst','y1990|eFirst','y2022|eJoin','eJoin|tsg','eJoin|cpbl','y2024|cpbl','y2024|brothers','y2024|lions','y2024|brandRakuten','y2024|fubon','y2024|dragons','y2024|tsg']}
+    };
+    const svg=document.getElementById('graph-svg'),edgeLayer=document.getElementById('edges'),nodeLayer=document.getElementById('nodes');
+    const byId=Object.fromEntries(nodes.map(n=>[n.id,n]));let mode='expanded',story=null,selected='cpbl';
+    const edgeKey=e=>`${e.from}|${e.to}`;
+    function make(tag,attrs={}){const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);return e}
+    function color(type){return ({league:'#357e78',team:'#357e78',year:'#e5ad49',event:'#d26b4d',brand:'#7963a8',org:'#6289a7'})[type]||'#888'}
+    function nodeMarkup(n){const g=make('g',{class:`node-group ${n.type}${n.id===selected?' selected':''}`,transform:`translate(${n.x} ${n.y})`,tabindex:'0',role:'button','aria-label':`${n.label}，${({league:'聯盟',team:'競賽隊伍',year:'年份',event:'事件',brand:'隊名品牌',org:'組織'})[n.type]}`,'data-id':n.id});let shape;if(n.type==='year'){shape=make('circle',{class:'node-shape',r:n.r,fill:'#fff7df',stroke:color(n.type)})}else{shape=make('rect',{class:'node-shape',x:-n.r*1.45,y:-n.r*.62,width:n.r*2.9,height:n.r*1.24,rx:15,fill:({league:'#e5f2ee',team:'#e9f3f0',event:'#fff0e9',brand:'#f0ecf8',org:'#eaf1f6'})[n.type],stroke:color(n.type)})}g.append(shape);const words=n.short||n.label;const label=make('text',{class:'node-label',y:words.length>11?-4:5});if(words.length>11){const cut=Math.ceil(words.length/2),t1=make('tspan',{x:0,dy:0}),t2=make('tspan',{x:0,dy:17});t1.textContent=words.slice(0,cut);t2.textContent=words.slice(cut);label.append(t1,t2)}else label.textContent=words;g.append(label);g.addEventListener('click',()=>selectNode(n.id));g.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();selectNode(n.id)}});return g}
+    function curve(a,b){const dx=b.x-a.x,dy=b.y-a.y;const len=Math.hypot(dx,dy)||1;const ux=dx/len,uy=dy/len;const sx=a.x+ux*(a.r*.72),sy=a.y+uy*(a.r*.52),ex=b.x-ux*(b.r*.78),ey=b.y-uy*(b.r*.55);const bend=Math.min(44,Math.abs(dx)*.09+Math.abs(dy)*.025)*(dy>=0?1:-1);const mx=(sx+ex)/2,my=(sy+ey)/2+bend;return {d:`M${sx},${sy} Q${mx},${my} ${ex},${ey}`,lx:mx,ly:my-7}}
+    function render(){edgeLayer.replaceChildren();nodeLayer.replaceChildren();const visible=n=>mode==='expanded'||basics.has(n.id);for(const e of edges){if(mode==='basic'&&!basicEdges.has(edgeKey(e)))continue;const a=byId[e.from],b=byId[e.to],c=curve(a,b);const g=make('g',{class:'edge-group','data-edge':edgeKey(e)});g.append(make('path',{class:'edge',d:c.d}));const t=make('text',{class:'edge-label',x:c.lx,y:c.ly});t.textContent=e.label;g.append(t);edgeLayer.append(g)}for(const n of nodes){if(visible(n))nodeLayer.append(nodeMarkup(n))}applyFocus();if(selected&&visible(byId[selected]))showDetail(selected)}
+    function showDetail(id){const n=byId[id];if(!n)return;document.getElementById('detail-title').textContent=n.label;document.getElementById('detail-body').textContent=n.body;const extra=document.getElementById('detail-extra');extra.replaceChildren();const related=edges.filter(e=>e.from===id||e.to===id);if(related.length){const h=document.createElement('p');h.className='micro';h.innerHTML='<b>圖上關係：</b>';const ul=document.createElement('ul');for(const e of related){const li=document.createElement('li');li.textContent=`${byId[e.from].label} —${e.label}→ ${byId[e.to].label}`;ul.append(li)}extra.append(h,ul)}const box=document.getElementById('detail-sources');box.replaceChildren();for(const key of n.sources||[]){const s=sources[key];const a=document.createElement('a');a.href=s.url;a.target='_blank';a.rel='noreferrer';a.textContent=s.label;const small=document.createElement('span');small.className='micro';small.textContent=s.date;box.append(a,small)}document.querySelectorAll('.node-group').forEach(el=>el.classList.toggle('selected',el.dataset.id===id));selected=id}
+    function selectNode(id){selected=id;showDetail(id)}
+    function applyFocus(){document.querySelectorAll('.node-group,.edge-group').forEach(e=>e.classList.remove('dim','path-node','active'));if(!story)return;const s=stories[story],ns=new Set(s.nodes),es=new Set(s.edges);document.querySelectorAll('.node-group').forEach(e=>{if(!ns.has(e.dataset.id))e.classList.add('dim');else e.classList.add('path-node')});document.querySelectorAll('.edge-group').forEach(e=>{if(!es.has(e.dataset.edge))e.classList.add('dim');else e.classList.add('active')})}
+    document.querySelectorAll('.mode-btn').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.mode;document.querySelectorAll('.mode-btn').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));if(mode==='basic'&&selected&&!basics.has(selected))selected='cpbl';render()}));
+    document.querySelectorAll('.story').forEach(b=>b.addEventListener('click',()=>{const id=b.dataset.story;story=story===id?null:id;document.querySelectorAll('.story').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.story===story)));render()}));
+    document.getElementById('clear-focus').addEventListener('click',()=>{story=null;document.querySelectorAll('.story').forEach(x=>x.setAttribute('aria-pressed','false'));applyFocus()});
+    render();
+  })();
+  </script>
+</body>
+</html>
