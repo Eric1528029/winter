@@ -64,7 +64,7 @@
       <div class="report-grid">
         <article class="panel report-card"><h3>節點類型與圖上實例</h3><ul>
           <li><b>聯盟：</b>中華職棒大聯盟（CPBL），代表競賽制度與聯盟資料來源。</li>
-          <li><b>競賽隊伍：</b>桃園競賽隊伍、台鋼雄鷹與 2024 六隊名單中的各隊，代表聯盟承認並參與賽季的棒球隊伍。</li>
+          <li><b>競賽隊伍：</b>桃園隊史脈絡、2024 樂天桃猿、台鋼雄鷹與 2024 六隊名單中的其他隊伍，代表聯盟承認並參與賽季的棒球隊伍。2024 樂天桃猿隊伍節點與其品牌節點分開。</li>
           <li><b>隊名／品牌：</b>Lamigo Monkeys、Rakuten Monkeys（樂天桃猿），表示隊伍對外使用的名稱或品牌；不等同法律法人。</li>
           <li><b>事件：</b>桃園主場與 Lamigo 更名、Rakuten 股權移轉基本協議、Rakuten 名稱公告、台鋼獲准加入等有日期的沿革紀錄。</li>
           <li><b>年份：</b>1989、1990、2004、2011、2019、2022、2024，表示事件或賽季的時間點；年份節點不代表完整賽季資料。</li>
@@ -72,7 +72,7 @@
         </ul></article>
         <article class="panel report-card"><h3>連線意義與圖上實例</h3><ul>
           <li><b>「成立／首季於」：</b>CPBL 與 1989 年成立、1990 年首季事件相連。</li>
-          <li><b>「代表隊名／使用品牌」：</b>桃園競賽隊伍和 Lamigo、Rakuten 品牌相連，呈現聯盟沿革中的隊名脈絡；不宣稱法人相同。</li>
+          <li><b>「代表隊名／使用品牌」：</b>桃園隊史脈絡和 Lamigo、Rakuten 品牌相連；2024 樂天桃猿競賽隊伍另連至其品牌名稱；不宣稱法人相同。</li>
           <li><b>「在該年發生」：</b>隊伍更名、移轉協議、名稱公告或加入事件連到年份節點。</li>
           <li><b>「簽訂基本協議」：</b>Rakuten 集團與 La New 連到 2019 年協議事件；用語保留公告原文的「基本協議」。</li>
           <li><b>「加入／列入賽季名單」：</b>台鋼加入事件連到 CPBL；2024 六隊名單連到該季六支競賽隊伍。</li>
@@ -93,7 +93,7 @@
       <div class="section-head"><div><h2 id="comparison-title">Before / After｜擴充了哪些資料</h2><p>使用圖上「基礎圖／擴充圖」按鈕可直接比較差異。</p></div></div>
       <div class="panel table-wrap"><table class="compare"><thead><tr><th>面向</th><th>Before｜基礎圖</th><th>After｜擴充圖</th></tr></thead><tbody>
         <tr><td><b>隊名沿革</b></td><td>以桃園競賽隊伍和隊名品牌呈現 Lamigo → Rakuten 的概略順序。</td><td>新增 2004、2011、2019 年份與移往桃園、股權移轉基本協議、新隊名公告等事件節點及關係。</td></tr>
-        <tr><td><b>資料身分</b></td><td>以單一「隊伍」脈絡概括競賽隊伍和名稱。</td><td>新增「隊名／品牌」「組織」「事件」節點；把品牌變化和股權基本協議分開標示，並限制可支持的推論。</td></tr>
+        <tr><td><b>資料身分</b></td><td>以單一「隊伍」脈絡概括競賽隊伍和名稱。</td><td>新增「隊名／品牌」「組織」「事件」節點，並為 2024 樂天桃猿競賽隊伍獨立建點；把品牌變化和股權基本協議分開標示，並限制可支持的推論。</td></tr>
         <tr><td><b>聯盟擴編</b></td><td>只顯示 CPBL 和現行球隊的基本隸屬關係。</td><td>新增 1989 創立、1990 首季、2022 台鋼成為第六隊及 2024 六隊名單等節點與時間關係。</td></tr>
         <tr><td><b>新增／修正關係</b></td><td>「隊伍有名稱」和「隊伍參賽」等概略關係。</td><td>細分「於某年發生」「使用品牌」「簽訂基本協議」「成為第六隊」「列入 2024 名單」；年份、事件、組織與競賽隊伍不再混作同一節點。</td></tr>
         <tr><td><b>可回答的問題</b></td><td>可說明隊名大致改變及現有隊伍。</td><td>可沿年份和事件解釋隊名品牌變化；可用台鋼加入和 2024 名單說明六隊格局如何形成，並逐項追查官方證據。</td></tr>
@@ -144,7 +144,8 @@
       {id:'laNew',label:'La New',type:'org',x:600,y:680,r:45,body:'La New 為 Rakuten 2019-09-19 公告所列的基本協議另一方。',sources:['rakutenTransfer']},
       {id:'eTransfer',label:'全數股權移轉基本協議',type:'event',x:390,y:824,r:69,body:'2019-09-19 Rakuten 公告稱，Rakuten 與 La New 簽訂關於移轉 Lamigo Monkeys 全數股權的基本協議。保留公告中的「基本協議」字樣，不改寫成已完成交易或法人變更。',sources:['rakutenTransfer']},
       {id:'eNewName',label:'公告新隊名',type:'event',x:820,y:680,r:52,body:'2019-12-17 Rakuten Group 公告，Lamigo Monkeys 的新隊名為 Rakuten Monkeys。中文「樂天桃猿」可由 CPBL 官方隊伍名錄核對。',sources:['rakutenName','cpblHome','cpblHistory']},
-      {id:'brandRakuten',label:'Rakuten Monkeys／樂天桃猿',type:'brand',x:1030,y:680,r:66,body:'Rakuten 公告的英文名稱為 Rakuten Monkeys；CPBL 官方中文隊伍名錄使用「樂天桃猿」。此節點表示隊名／品牌，不代表法律法人名稱。',sources:['rakutenName','cpblHome','cpblHistory']},
+        {id:'brandRakuten',label:'Rakuten Monkeys／樂天桃猿',type:'brand',x:1030,y:680,r:66,body:'Rakuten 公告的英文名稱為 Rakuten Monkeys；CPBL 官方中文隊伍名錄使用「樂天桃猿」。此節點表示隊名／品牌，不代表法律法人名稱。',sources:['rakutenName','cpblHome','cpblHistory']},
+        {id:'rakutenTeam',label:'樂天桃猿競賽隊伍',short:'2024 樂天桃猿',type:'team',x:1030,y:824,r:54,body:'CPBL 官方隊伍名錄與歷史賽季資料中的競賽隊伍節點，名單年份為 2024 賽季。它與「Rakuten Monkeys／樂天桃猿」品牌節點分開，用來區分參賽隊伍與對外名稱。',sources:['cpblHistory','cpblResults','cpblHome']},
       {id:'tsg',label:'台鋼雄鷹',type:'team',x:1280,y:680,r:53,body:'台鋼雄鷹官方球隊介紹記載球隊於 2022 年底加盟 CPBL、成為第六隊。這裡把它視為競賽隊伍；未從該說法推論法律法人。',sources:['tsgAbout','cpblHistory']},
       {id:'y2022',label:'2022',type:'year',x:1210,y:824,r:35,body:'台鋼雄鷹官方球隊沿革記載 04.27 通過 CPBL 常務理事會審查成為第六隊；官方介紹亦稱 2022 年底正式加盟。',sources:['tsgAbout']},
       {id:'eJoin',label:'台鋼成為第六隊／加盟',type:'event',x:1390,y:824,r:63,body:'台鋼雄鷹官方資料記載 2022 年 04.27 通過審查、成為第六隊，並於 2022 年底加盟 CPBL。本圖不把加盟審查日當成一軍首場日期。',sources:['tsgAbout','cpblHistory']},
@@ -162,14 +163,14 @@
       {from:'y2019',to:'eTransfer',label:'發生於',sources:['rakutenTransfer']},{from:'rakutenOrg',to:'eTransfer',label:'協議一方',sources:['rakutenTransfer']},{from:'laNew',to:'eTransfer',label:'協議一方',sources:['rakutenTransfer']},{from:'eTransfer',to:'taoyuanTeam',label:'協議標的隊伍',sources:['rakutenTransfer']},
       {from:'y2019',to:'eNewName',label:'發生於',sources:['rakutenName']},{from:'eNewName',to:'brandRakuten',label:'公告名稱',sources:['rakutenName']},{from:'taoyuanTeam',to:'brandRakuten',label:'聯盟隊史名稱',sources:['cpblHistory','cpblHome']},{from:'taoyuanTeam',to:'brandLamigo',label:'聯盟隊史名稱',sources:['cpblHistory','rakutenTransfer']},
       {from:'y2022',to:'eJoin',label:'發生於',sources:['tsgAbout']},{from:'eJoin',to:'tsg',label:'成為第六隊',sources:['tsgAbout']},{from:'eJoin',to:'cpbl',label:'加盟聯盟',sources:['tsgAbout']},
-      {from:'y2024',to:'cpbl',label:'賽季名單',sources:['cpblHistory','cpblResults']},
-      ...['brothers','lions','brandRakuten','fubon','dragons','tsg'].map(id=>({from:'y2024',to:id,label:'列入 2024 名單',sources:id==='tsg'?['cpblHistory','cpblResults','tsgAbout']:['cpblHistory','cpblResults']}))
+      {from:'y2024',to:'cpbl',label:'賽季名單',sources:['cpblHistory','cpblResults']},{from:'brandRakuten',to:'rakutenTeam',label:'2024 隊名品牌',sources:['cpblHistory','cpblResults','cpblHome']},
+      ...['brothers','lions','rakutenTeam','fubon','dragons','tsg'].map(id=>({from:'y2024',to:id,label:'列入 2024 名單',sources:id==='tsg'?['cpblHistory','cpblResults','tsgAbout']:['cpblHistory','cpblResults']}))
     ];
-    const basics=new Set(['cpbl','taoyuanTeam','brandLamigo','brandRakuten','tsg','brothers','lions','fubon','dragons','y2024']);
-    const basicEdges=new Set(['taoyuanTeam|brandLamigo','taoyuanTeam|brandRakuten','y2024|cpbl','y2024|brothers','y2024|lions','y2024|brandRakuten','y2024|fubon','y2024|dragons','y2024|tsg']);
+    const basics=new Set(['cpbl','taoyuanTeam','brandLamigo','brandRakuten','rakutenTeam','tsg','brothers','lions','fubon','dragons','y2024']);
+    const basicEdges=new Set(['taoyuanTeam|brandLamigo','taoyuanTeam|brandRakuten','brandRakuten|rakutenTeam','y2024|cpbl','y2024|brothers','y2024|lions','y2024|rakutenTeam','y2024|fubon','y2024|dragons','y2024|tsg']);
     const stories={
       monkeys:{label:'桃猿沿革',nodes:['y2004','eFoundedMonkeys','taoyuanTeam','y2011','eMove','brandLamigo','y2019','rakutenOrg','laNew','eTransfer','eNewName','brandRakuten'],edges:['y2004|eFoundedMonkeys','eFoundedMonkeys|taoyuanTeam','taoyuanTeam|eMove','y2011|eMove','eMove|brandLamigo','y2019|eTransfer','rakutenOrg|eTransfer','laNew|eTransfer','eTransfer|taoyuanTeam','y2019|eNewName','eNewName|brandRakuten','taoyuanTeam|brandRakuten','taoyuanTeam|brandLamigo']},
-      six:{label:'六隊形成',nodes:['cpbl','eFounded','y1989','eFirst','y1990','y2022','eJoin','tsg','y2024','brothers','lions','brandRakuten','fubon','dragons'],edges:['cpbl|eFounded','y1989|eFounded','cpbl|eFirst','y1990|eFirst','y2022|eJoin','eJoin|tsg','eJoin|cpbl','y2024|cpbl','y2024|brothers','y2024|lions','y2024|brandRakuten','y2024|fubon','y2024|dragons','y2024|tsg']}
+      six:{label:'六隊形成',nodes:['cpbl','eFounded','y1989','eFirst','y1990','y2022','eJoin','tsg','y2024','brothers','lions','brandRakuten','rakutenTeam','fubon','dragons'],edges:['cpbl|eFounded','y1989|eFounded','cpbl|eFirst','y1990|eFirst','y2022|eJoin','eJoin|tsg','eJoin|cpbl','y2024|cpbl','y2024|brothers','y2024|lions','y2024|rakutenTeam','brandRakuten|rakutenTeam','y2024|fubon','y2024|dragons','y2024|tsg']}
     };
     const svg=document.getElementById('graph-svg'),edgeLayer=document.getElementById('edges'),nodeLayer=document.getElementById('nodes');
     const byId=Object.fromEntries(nodes.map(n=>[n.id,n]));let mode='expanded',story=null,selected='cpbl';
